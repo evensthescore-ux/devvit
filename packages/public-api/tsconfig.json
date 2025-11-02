@@ -4,8 +4,9 @@
     "rootDir": "./src",
     "exactOptionalPropertyTypes": false,
     "stripInternal": true,
+    "target": "ES2015",
+    "lib": ["ES2017", "DOM"]
   },
   "exclude": ["node_modules"],
-  "extends": "@devvit/tsconfig/base.json",
   "include": ["src"]
 }

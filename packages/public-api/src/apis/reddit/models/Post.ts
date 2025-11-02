@@ -5,7 +5,7 @@ import type {
   SubmitRequest,
   SubmitResponse,
 } from '@devvit/protos';
-import type {
+import {
   GalleryMediaStatus as GalleryMediaStatusProto,
   SetCustomPostPreviewRequest_BodyType,
 } from '@devvit/protos';
@@ -524,10 +524,10 @@ export class Post {
     this.#distinguishedBy = data.distinguished;
     this.#secureMedia = data.secureMedia;
 
-    this.#modReportReasons = ((data.modReports as unknown as [string, string]) ?? []).map(
+    this.#modReportReasons = ((data.modReports as unknown as [string, string][]) ?? []).map(
       ([reason]) => reason
     );
-    this.#userReportReasons = ((data.userReports as unknown as [string, string]) ?? []).map(
+    this.#userReportReasons = ((data.userReports as unknown as [string, string][]) ?? []).map(
       ([reason]) => reason
     );
 
